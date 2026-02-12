@@ -21,7 +21,7 @@ bun install
 
 ## Configuration
 
-Before running tests, update the `BASE_URL` in `index.ts`:
+Before running tests, update the `BASE_URL` in `index.test.ts`:
 
 ```typescript
 const BASE_URL = 'http://localhost:3000'; // Your backend URL
